@@ -1,0 +1,18 @@
+[project]
+name = "hermes-a2a-sdk-reproduction"
+version = "0.1.0"
+description = "Minimal a2a-sdk reproduction for Hermes A2A plugin conformance bugs"
+requires-python = ">=3.10"
+dependencies = [
+    "a2a-sdk==1.1.0",
+    "httpx>=0.28,<1",
+    "pyyaml==6.0.3",
+    "python-dotenv==1.2.2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-asyncio>=0.24,<2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
